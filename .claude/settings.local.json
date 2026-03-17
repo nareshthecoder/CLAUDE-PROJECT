@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find \"C:/Users/LENOVO/CLAUDE-PROJECT/src/main/java/com/example/demo\" -type f -name \"*.java\" -exec basename {})",
+      "Bash(./mvnw compile:*)",
+      "Bash(mvn compile:*)"
+    ]
+  }
+}
